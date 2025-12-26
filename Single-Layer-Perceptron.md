@@ -88,10 +88,14 @@ A pre-defined single layer perceptron is a ready-made, optimized implementation 
 
 <img width="1681" height="459" alt="image" src="https://github.com/user-attachments/assets/c801fa92-fb07-4eae-9dc9-278556813f01" />
 
+
+## Manual Single-Layer Perceptron
+
+A manual single layer perceptron is a supervised linear classification model that is implemented from scratch, where the weight updates, bias adjustment, learning rate, and training iterations are explicitly coded by the user to understand the perceptron learning process.
+
 ## Code implementation of manually built Single Layer Perceptron for AND, OR and XOR operations
 
 <img width="687" height="447" alt="image" src="https://github.com/user-attachments/assets/8c5f795f-f72b-4ef8-bce8-1e71a83c3df6" />
-
 
 [Colab Notebook](https://github.com/Shahilasulthana/DeepLearning/blob/main/Manual_SUP.ipynb)
 
